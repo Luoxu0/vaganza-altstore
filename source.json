@@ -1,0 +1,46 @@
+{
+  "name": "Vaganza Group",
+  "subtitle": "Property Management Dashboard",
+  "description": "Private source for the Vaganza Group property management dashboard app.",
+  "iconURL": "https://raw.githubusercontent.com/Luoxu0/vaganza-altstore/main/icon.png",
+  "tintColor": "#C4603A",
+  "apps": [
+    {
+      "name": "Vaganza",
+      "bundleIdentifier": "com.flamingo.dashboard",
+      "developerName": "Vaganza Group",
+      "subtitle": "Flamingo Hotel & Apartments Dashboard",
+      "localizedDescription": "Property management dashboard for Flamingo Hotel Malta, Flamingo Apartments, and Hostaway listings. Live occupancy, arrivals, departures, transactions, revenue reports, 7-day forecast, staff shifts, and profit & loss — all in one app.",
+      "iconURL": "https://raw.githubusercontent.com/Luoxu0/vaganza-altstore/main/icon.png",
+      "tintColor": "#C4603A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-03-27T00:00:00+01:00",
+          "localizedDescription": "Initial release — Cloudbeds Hotel, Cloudbeds Apartments, and Hostaway dashboards with liquid glass UI, background refresh, and terracotta gradient design.",
+          "downloadURL": "https://github.com/Luoxu0/vaganza-altstore/releases/download/v1.0/FlamingoDashboard.ipa",
+          "size": 1259539,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.team-identifier"
+        ],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Vaganza Dashboard v1.0",
+      "identifier": "vaganza-v1-release",
+      "caption": "Three dashboards — Flamingo Hotel, Flamingo Apartments, and Hostaway — with liquid glass UI and live data.",
+      "date": "2026-03-27T00:00:00+01:00",
+      "tintColor": "#C4603A",
+      "notify": false
+    }
+  ]
+}
